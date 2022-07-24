@@ -1,0 +1,1 @@
+Let's not make our programming languages, jack of all trades and master of none.
