@@ -10,4 +10,4 @@ If you're curious about Sasm, that's great, but know that this language isn't ma
 Sasm aims to be fast and lightweight, and follows a spec-first approach for the design of the language. It is meant to be a compilation target, but can be used for about anything you use modern programming languages for.
 
 #### What Sasm does *not* aim to be ####
-Sasm has no intentions of competing with C++, Rust or other higher-level languages - it doesn't aim to be that abstract anyway. Read the Zen of Sasm for more information on what this language aims to be.
+Sasm has no intentions of competing with C++, Rust or other higher-level languages - it doesn't aim to be that abstract anyway. Read the `Design Goals` section of this wiki for more information on what this language aims to be.
