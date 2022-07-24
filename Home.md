@@ -1,1 +1,1 @@
-Welcome to the Sasm wiki!
+This is the Sasm wiki.
