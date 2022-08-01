@@ -1,1 +1,1 @@
-This is the Chlorine wiki.
+This is the Chlore wiki.
