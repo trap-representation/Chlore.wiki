@@ -10,6 +10,6 @@ If you're curious about Chlore, that's great, but know that this language isn't 
 Chlore aims to be fast and lightweight, and follows a spec-first approach for the design of the language. It is meant to be a compilation target, but can be used for about anything you use modern programming languages for.
 
 #### What Chlore does *not* aim to be ####
-Chlore has no intentions of competing with C++, Rust or other higher-level languages - it doesn't aim to be that abstract anyway. Chlore was built as a compilation target, and is *not* meant to be a "modern" language that *only* aims to target "modern" hardware. The Chlore language is built with exotic architectures in mind as much as it is built with "modern" hardware in mind.
+Chlore has no intentions of competing with C++, Rust or other higher-level languages - it doesn't aim to be that abstract anyway. Chlore is built to be a compilation target, and is *not* meant to be a "modern" language that *only* aims to target "modern" hardware. The Chlore language is built with exotic architectures in mind as much as it is built with "modern" hardware in mind.
 
 Read the `Design Goals` section of this wiki for more information on what this language aims to be.
