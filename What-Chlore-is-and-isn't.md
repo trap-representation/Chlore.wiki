@@ -1,7 +1,7 @@
 What Chlore is and isn't
 ----
 
-Chlore is a stack-based language, which was initially built as a compilation target, but now is turning into more of a general purpose language that one can use for their everyday programming tasks.
+Chlore is a stack-based language, which was initially built as a translation target, but now is turning into more of a general purpose language that one can use for their everyday programming tasks.
 
 #### Who should use Chlore ####
 If you're curious about Chlore, that's great, but know that this language isn't made for everyone. Unless you're someone who's interested in concatenative languages, or are looking for a compilation target, this language is most likely *not* for you. Also, note that if you're expecting modern language features like automatic memory management, free memory-safety checks, etc., you're probably going to be disappointed - Chlore implementations are *not* required to have these "features".
